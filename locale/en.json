@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Office workbench",
+    "description": "Local Word and Excel document tooling for DeepSeek Harness. The first tool splits an A3 landscape, two-column worksheet into two A4 portrait print pages per sheet, keeping reading order. It accepts .doc, .docx and .pdf, detects the whitespace gutter between columns, scales uniformly and centers the content with a safe margin (about 5 mm by default). Ask the assistant to split an A3 worksheet into A4, call the office_a3_to_a4_split tool, or enter /a3toa4 <absolute file path>. Tools are registered in a catalog over a shared Office runtime so future Word and Excel tools can join the same bundle. Best for electronic or Word-exported worksheets with a clear column gap; scans, full-page images, or pages without a clear gutter may need manual handling."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "dsh-office-workbench",
+  "version": "1.1.0",
+  "type": "module",
+  "description": "Local Word and Excel document tooling for DeepSeek Harness, starting with an A3-to-A4 portrait worksheet splitter.",
+  "license": "MIT",
+  "author": "CodeArt",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ali520Z/dsh-office-workbench.git"
+  },
+  "homepage": "https://github.com/Ali520Z/dsh-office-workbench#readme",
+  "bugs": {
+    "url": "https://github.com/Ali520Z/dsh-office-workbench/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "office",
+    "word",
+    "excel",
+    "worksheet",
+    "a3",
+    "a4"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "src/**/*.js",
+    "scripts/**/*.py",
+    "scripts/**/*.ps1",
+    "tests/**/*.mjs",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs/**/*.md",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "scripts": {
+    "test": "node tests/smoke.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
